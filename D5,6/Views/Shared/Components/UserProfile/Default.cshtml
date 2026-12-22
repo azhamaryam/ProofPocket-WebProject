@@ -1,0 +1,10 @@
+@model ProofPocket.ViewModels.UserProfileViewModel
+
+<div class="user-profile-component">
+    <div class="profile-name">@Model.FullName</div>
+    <div class="profile-email">@Model.Email</div>
+    @if (Model.ShowRole)
+    {
+        <div class="profile-role">@Model.Role</div>
+    }
+</div>
